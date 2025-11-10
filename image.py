@@ -17,6 +17,7 @@ def get_image(image_id):
     # files is a list of everyting in folder (just the image)
     files = os.listdir(folder)
 
+
     # set picture as the image, assume 1 picture per folder
     picture = files[0]
 
