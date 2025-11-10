@@ -5,9 +5,7 @@ import os
 app = Flask(__name__)
 
 # This route gets an image based on a given image_id. The image exists
-#     in image/{image_id}/picture.png and sends returns it
-#     file manipulation documentation here: https://docs.python.org/3/library/os.html
-#     Routing API logic used from CS 493
+#     in image/{image_id}/picture.png 
 @app.route("/images/<image_id>", methods=["GET"])
 def get_image(image_id):
 
