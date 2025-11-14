@@ -40,11 +40,11 @@ A2. Post an image - uploads the image "files" as see in the example call with th
 
       This code will delete the directory "TESTPOST" that was added from the test POST call.
 
-Example of client side that uses the various microservice routes. NEED TO BE RUN IN-ORDER
-if __name__ == "__main__":
-    #test_get()
-    #test_post()
-    #test_delete()
+     Example of client side that uses the various microservice routes. NEED TO BE RUN IN-ORDER
+     if __name__ == "__main__":
+         #test_get()
+         #test_post()
+         #test_delete()
       
   C
 
