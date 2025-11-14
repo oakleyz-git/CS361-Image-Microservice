@@ -24,7 +24,7 @@ A2. Post an image - uploads the image "files" as see in the example call with th
     
        This code will sucessfully get an image from the image.py microservice and copy the contents to a "TestGet" folder on
        the client side
----------------------------------------------------------------------------
+
       Example call POST:
       url = 'http://127.0.0.1:8080/images/TestPost'
       with open("TestGet/test_image.png", "rb") as f:
@@ -33,7 +33,7 @@ A2. Post an image - uploads the image "files" as see in the example call with th
 
         This code will sucessfully add the test image from the "TestGet" folder to the images directory with "TestPost" being
         the {image_Id}
------------------------------------------------------------------------------         
+       
       Example call DELETE:
       url = 'http://127.0.0.1:8080/images/TestPost'
       response = requests.delete(url)
