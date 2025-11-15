@@ -48,5 +48,5 @@ A2. Post an image - uploads the image "files" as see in the example call with th
       
   C: 
   
-![Image Microservice Sequence Diagram](UML_Sequence_Diagram_Image_Microservice.jpg)
+![Image Microservice Sequence Diagram](UML_Sequence_Diagram_Image_Microservice.JPG)
 
