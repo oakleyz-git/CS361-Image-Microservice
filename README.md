@@ -46,5 +46,5 @@ A2. Post an image - uploads the image "files" as see in the example call with th
          #test_post()
          #test_delete()
       
-  C
+  C: ![Image Microservice Sequence Diagram](UML_Sequence_Diagram_image_Microservice.jpg)
 
