@@ -1,6 +1,5 @@
 # CS361-Image-Microservice Communication Contract
-This Microservice stores, retrieves and deletes images stored locally. The URL used should be http://127.0.0.1:8080
-To run, start: python image.py
+This Microservice stores, retrieves and deletes images stored locally
 
 A1. Retrieve an image - Returns an image file for the specified image_ID found at the end of the url
      Example Call: requests.get(http://127.0.0.1:8080/images/68faf55b66e7685d4e5a7ab)
